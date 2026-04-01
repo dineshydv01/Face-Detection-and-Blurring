@@ -1,4 +1,4 @@
-3. README File
+
 📌 Project Name
 
 Face Detection and Blurring System
